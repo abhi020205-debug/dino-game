@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f7f7f7;
+  user-select: none;
+}
+
+#score {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#game {
+  width: 600px;
+  height: 200px;
+  border: 2px solid #000;
+  margin: 15px auto;
+  position: relative;
+  overflow: hidden;
+  background: white;
+}
+
+#dino {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 50px;
+  background: url("dino.jpg") no-repeat center/contain;
+}
+
+/* Obstacles */
+.obstacle {
+  position: absolute;
+  right: -40px;
+}
+
+.cactus {
+  width: 20px;
+  height: 40px;
+  bottom: 0;
+  background: url("cactus.jpg") no-repeat center/contain;
+}
+
+.bird {
+  width: 30px;
+  height: 30px;
+  bottom: 80px;
+  background: url("bird.jpg") no-repeat center/contain;
+}
+
+/* Jump animation */
+.jump {
+  animation: jump 0.4s linear;
+}
+
+@keyframes jump {
+  0% { bottom: 0; }
+  50% { bottom: 80px; }
+  100% { bottom: 0; }
+}
+
+/* Mobile responsive */
+@media (max-width: 700px) {
+  #game {
+    width: 95%;
+  }
+}
